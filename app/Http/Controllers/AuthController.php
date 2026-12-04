@@ -68,4 +68,11 @@ class AuthController extends Controller
 
         return redirect()->route('login')->with('info', 'Anda telah berhasil keluar sistem.');
     }
+
+    public function showProfile(): View
+    {
+        $user = Auth::user();
+
+        return view('auth.profile', compact('user'));
+    }
 }

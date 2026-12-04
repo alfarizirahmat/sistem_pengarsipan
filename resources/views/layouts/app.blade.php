@@ -78,13 +78,13 @@
                             </a>
                         @endunless
 
-                        <div class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs">
-                            <i data-lucide="user-check" class="w-4 h-4 text-blue-700 flex-shrink-0"></i>
+                        <a href="{{ route('pengurus.akun') }}" title="Pengaturan Akun Pengurus" class="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-200 text-xs transition-colors group">
+                            <i data-lucide="user-check" class="w-4 h-4 text-blue-700 flex-shrink-0 group-hover:scale-110 transition-transform"></i>
                             <div>
-                                <span class="font-bold text-slate-900 block leading-tight">{{ auth()->user()->name ?? 'Pengurus RT' }}</span>
+                                <span class="font-bold text-slate-900 group-hover:text-blue-700 block leading-tight">{{ auth()->user()->name ?? 'Pengurus RT' }}</span>
                                 <span class="text-[10px] text-slate-500 block leading-none">{{ auth()->user()->jabatan ?? 'Ketua RT 005' }}</span>
                             </div>
-                        </div>
+                        </a>
 
                         <form action="{{ route('logout') }}" method="POST" class="inline">
                             @csrf

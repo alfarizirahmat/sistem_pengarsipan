@@ -33,6 +33,7 @@ Route::middleware('auth')->group(function () {
     // Pusat Pelayanan & Register Pengurus RT
     Route::get('/pengurus', [DashboardController::class, 'index'])->name('dashboard');
     Route::get('/dashboard', [DashboardController::class, 'index']);
+    Route::get('/pengurus/akun', [AuthController::class, 'showProfile'])->name('pengurus.akun');
 
     // Modul Kependudukan: Register Warga & KK (Sesuai LRS & ERD)
     Route::prefix('kependudukan')->group(function () {
